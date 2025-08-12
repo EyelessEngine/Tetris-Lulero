@@ -53,13 +53,6 @@ Este es un clon moderno del clásico juego Tetris, desarrollado con **React Nati
 
 ## Créditos
 
-Desarrollado por [Tu Nombre o Usuario].  
+Desarrollado por EyelessEngine.  
 Inspirado en el clásico Tetris.
 
-## Licencia
-
-MIT
-
----
-
-¡Diviértete jugando
